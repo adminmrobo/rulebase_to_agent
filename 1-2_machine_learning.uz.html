@@ -885,7 +885,7 @@ function mountIndex(root){
     '<p class="note gnote">Elementni tanlasangiz, faqat u bilan bevosita bogʻlangan qoʻshnilar koʻrsatiladi. Grafdagi nuqtani bossangiz ham boʻladi.</p></div></div>'+
     '<h3>Narvon yoʻli — avval bilish kerak boʻlgan narsalar va cheklovlar zanjiri</h3><div class="path ladder"></div>'+
     '<h3>Ochiq savollar · tekshirish kerak</h3><ul class="todo qs"></ul>';
-  // 칸 수 계산 오류 방지: 개념+방법 합
+  // 자리 수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
   types.forEach(function(t){var b=el('button','tchip',tl(t)+' '+count[t]); b.type='button'; b.setAttribute('aria-pressed',on[t]);
@@ -963,7 +963,7 @@ function mountIndex(root){
   cv.addEventListener('click',function(ev){var r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,best=null,bd=400;
     G.pts.forEach(function(p){var d=(p.X-x)*(p.X-x)+(p.Y-y)*(p.Y-y); if(d<bd){bd=d;best=p;}}); if(best)pick(best.id,true);});
   var rt; window.addEventListener('resize',function(){clearTimeout(rt); rt=setTimeout(draw,150);});
-  // 사다리 경로
+  // 선수 경로
   var lad=root.querySelector('.ladder'), chainE=KG.edges.filter(function(e){return (e.p==='lab:prerequisiteOf'&&N[e.s].type==='Method'&&N[e.o]&&N[e.o].type==='Method');});
   var nexts={},has={}; chainE.forEach(function(e){nexts[e.s]=e.o;has[e.o]=1;});
   var start=Object.keys(nexts).filter(function(k){return !has[k];})[0], seen={};
