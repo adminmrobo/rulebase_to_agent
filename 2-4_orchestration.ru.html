@@ -216,8 +216,8 @@ footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--ink);font-siz
 <meta name="dcterms.isPartOf" content="От rule base в блок-схеме до работающего ИИ">
 <!-- /lab-kg:head -->
 <link rel="alternate" hreflang="ko" href="2-4_orchestration.html"><link rel="alternate" hreflang="en" href="2-4_orchestration.en.html"><link rel="alternate" hreflang="zh-CN" href="2-4_orchestration.zh.html"><link rel="alternate" hreflang="ja" href="2-4_orchestration.ja.html"><link rel="alternate" hreflang="uz" href="2-4_orchestration.uz.html"><link rel="alternate" hreflang="ru" href="2-4_orchestration.ru.html"><link rel="alternate" hreflang="vi" href="2-4_orchestration.vi.html"><link rel="alternate" hreflang="x-default" href="2-4_orchestration.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
-<style>.fast a{white-space:normal;overflow-wrap:anywhere}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
-<body>
+<style>.fast a{white-space:normal;overflow-wrap:anywhere}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --><style id="snav-css">.snav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid #cfd9dc;box-shadow:0 1px 6px rgba(0,0,0,.05)}.snav>div{max-width:820px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center}.snav a{min-height:40px;display:inline-flex;align-items:center;padding:4px 14px;border:1px solid #b9c9cc;border-radius:999px;color:#14323a;text-decoration:none;font-size:14.5px;background:#fff;white-space:nowrap}.snav a.all{background:#0e6b6b;border-color:#0e6b6b;color:#fff;font-weight:700}.snav a:hover,.snav a:focus-visible{outline:2px solid #0e6b6b55}.snav .sp{flex:1}@media (max-width:520px){.snav>div{padding:6px 10px;gap:6px}.snav a{padding:4px 11px;font-size:13.5px}}</style></head>
+<body><!-- snav --><nav class="snav" aria-label="Оглавление всей серии"><div><a class="all" href="index.ru.html">☰ Оглавление всей серии</a><span class="sp"></span><a href="2-3_loop_engineering.ru.html" aria-label="← Назад · Часть 2, глава 3">← 2-3</a><a href="2-5_self_improving_loop.ru.html" aria-label="Далее · Часть 2, глава 5 →">2-5 →</a></div></nav><!-- /snav -->
 <div class="wrap">
 
 <header>
@@ -237,15 +237,16 @@ footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--ink);font-siz
   <nav class="toc" aria-label="Оглавление">
     <span class="eyebrow">Порядок в этой главе</span>
     <ol>
-      <li>Работа, непосильная в одиночку</li>
-      <li>Структура «дирижёр и исполнители»</li>
-      <li>Доводы «за»: улучшение на 90.2%</li>
-      <li>Доводы «против»: не создавайте мультиагентные системы</li>
-      <li>Сравним сами</li>
-      <li>Как ломается совместная работа</li>
-      <li>Python: лабораторный журнал</li>
-      <li>Случай АбаБота и ограничения</li>
-      <li>Итоги и анонс следующей главы</li>
+      <li><a href="#s1">Работа, непосильная в одиночку</a></li>
+      <li><a href="#s2">Структура «дирижёр и исполнители»</a></li>
+      <li><a href="#s3">Доводы «за»: улучшение на 90.2%</a></li>
+      <li><a href="#s4">Доводы «против»: не создавайте мультиагентные системы</a></li>
+      <li><a href="#s5">Сравним сами</a></li>
+      <li><a href="#s6">Как ломается совместная работа</a></li>
+      <li><a href="#s7">Python: лабораторный журнал</a></li>
+      <li><a href="#s8">Случай АбаБота и ограничения</a></li>
+      <li><a href="#s9">Материал, появившийся позже: если не идти через дирижёра</a></li>
+      <li><a href="#s10">Итоги и анонс следующей главы</a></li>
     </ol>
   </nav>
 </header>
@@ -536,7 +537,7 @@ print(<span class="s">f&quot;  В одиночку         успех {p:5.1%}  
   <div id="ckq"></div>
   <script type="application/json" id="ckqData">[["Какой ценой достигнуто превосходство мультиагентной исследовательской системы Anthropic над одиночным агентом?", ["Время проверки человеком вдвое больше", "Падение точности", "Примерно в 15 раз больше токенов, чем в обычном диалоге", "Время ответа в 10 раз больше"], 2, "Большая часть улучшения на +90.2% объяснялась тем, «сколько токенов потрачено». Поэтому тратить их стоит только на ценные задачи (раздел 3)."], ["Какова главная причина, по которой Cognition призвала «не создавать мультиагентные системы»?", ["Потому что модель слишком мала", "Если работать, не зная контекста друг друга, результаты не стыкуются", "Юридические проблемы", "Потому что субагенты слишком дёшевы"], 1, "Если объединить результаты раздельной работы, они окажутся построенными на разных допущениях и не сойдутся (раздел 4)."], ["Что ближе всего к выводу этой главы?", ["Всегда разделяй", "Всегда делай одним", "Независимые задачи разделять, взаимосвязанные делать одним", "Убрать человека"], 2, "И в симуляции разделение давало более точный результат, только когда связанность была невысокой (разделы 5 и 9)."], ["Какое из трёх устройств, сравнённых Letta, позволяло работникам обмениваться напрямую, минуя дирижёра?", ["Разобщённые работники (метахарнесс)", "Динамические рабочие потоки", "Общая доска сообщений", "Все три позволяли"], 2, "Только общая доска позволяла работникам отправлять записки друг другу. При этом в задаче с файлами памяти на Gemini 4 Neon выше оказались динамические потоки, так что впереди она не всегда (раздел 9)."]]</script>
 </section>
-<nav class="chnav" aria-label="Переход по главам"><a href="2-3_loop_engineering.html"><span>← Назад · Часть 2, глава 3</span><b>Инженерия циклов: когда повторять и когда останавливаться</b></a><a class="mid" href="2-6_reinforcement_thread.html#s9"><span>Оглавление всей серии</span><b>Часть 1, глава 9 · Часть 2, глава 6</b></a><a class="nx" href="2-5_self_improving_loop.html"><span>Далее · Часть 2, глава 5 →</span><b>Цикл самосовершенствования на примере Hermes</b></a></nav>
+<nav class="chnav" aria-label="Переход по главам"><a href="2-3_loop_engineering.html"><span>← Назад · Часть 2, глава 3</span><b>Инженерия циклов: когда повторять и когда останавливаться</b></a><a class="mid" href="index.ru.html"><span>Оглавление всей серии</span><b>Часть 1, глава 9 · Часть 2, глава 6</b></a><a class="nx" href="2-5_self_improving_loop.html"><span>Далее · Часть 2, глава 5 →</span><b>Цикл самосовершенствования на примере Hermes</b></a></nav>
 <!-- lab-kg:body -->
 <section class="kgx kgx-sec" id="kg"><div class="kgx-wrap">
 <h2>Указатель знаний — искать на этой странице</h2>

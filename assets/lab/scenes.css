@@ -1,0 +1,18 @@
+/* 연구실 장면: 움직이는 그림 + 인턴·X1~X3 대화 (흰 바탕, 밝은 페이지와 어두운 페이지 공용) */
+.ls{--ink:#1f2937;--mut:#5b6472;--line:#dfe4ea;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px;margin:18px 0;line-height:1.75}
+.ls h3{margin:0 0 4px;font-size:20px;color:var(--ink)}.ls .ls-sub{margin:0 0 12px;color:var(--mut);font-size:15px}
+.ls canvas{display:block;width:100%;border-radius:12px;background:#f7f9fc;border:1px solid var(--line)}
+.ls .ls-bar{display:flex;gap:10px;align-items:center;margin:10px 0 14px}
+.ls .ls-bar button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid #b9c3cf;background:#fff;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.ls .ls-bar button:hover,.ls .ls-bar button:focus-visible{border-color:#16795a;outline:2px solid #16795a33}
+.ls .ls-bar input{flex:1;min-width:60px;accent-color:#16795a}
+.ls .ls-cap{min-height:3.5em;margin:0 0 6px;padding:8px 14px;border-left:4px solid #16795a;background:#eef8f4;border-radius:0 10px 10px 0;font-weight:600;font-size:16px}
+.ls .ls-note{margin:8px 0 0;font-size:13.5px;color:var(--mut)}
+.ls-talk{display:grid;gap:10px;margin-top:14px}
+.ls-line{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:end}
+.ls-line img{width:72px;height:72px;object-fit:contain;image-rendering:pixelated}
+.ls-line>div{position:relative;background:#f7f9fc;border:1px solid var(--line);border-left:4px solid var(--c,#888);border-radius:4px 14px 14px 14px;padding:8px 14px}
+.ls-line b{display:block;font-size:13.5px;color:var(--c,#555)}.ls-line p{margin:0!important;color:var(--ink);font-size:16px}
+.ls-line.r{grid-template-columns:1fr 72px}.ls-line.r img{order:2}.ls-line.r>div{border-left:1px solid var(--line);border-right:4px solid var(--c,#888);border-radius:14px 4px 14px 14px}
+.ls-sia{--c:#4b5563}.ls-moa{--c:#a3591b}.ls-x1{--c:#b83275}.ls-x2{--c:#0f766e}.ls-x3{--c:#8a6d00}.ls-doc{--c:#0e6b8a}.ls-asst{--c:#9d3c8c}.ls-fly{--c:#b3261e}.ls-robo{--c:#2f6b3a}
+@media (max-width:600px){.ls{padding:14px 12px}.ls-line{grid-template-columns:54px 1fr;gap:8px}.ls-line.r{grid-template-columns:1fr 54px}.ls-line img{width:54px;height:54px}}
