@@ -828,7 +828,7 @@ function mountIndex(root){
     '<p class="note gnote">选择一个项目后，只显示与其直接相连的邻居。也可以点击图中的点。</p></div></div>'+
     '<h3>阶梯路径 — 需要先知道的内容与限制的链条</h3><div class="path ladder"></div>'+
     '<h3>开放问题 · 待核实</h3><ul class="todo qs"></ul>';
-  // 자리 수 계산 오류 방지: 개념+방법 합
+  // 자리 개수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
   types.forEach(function(t){var b=el('button','tchip',tl(t)+' '+count[t]); b.type='button'; b.setAttribute('aria-pressed',on[t]);

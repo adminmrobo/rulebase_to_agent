@@ -462,7 +462,7 @@
    "id": "lab:sim/chihuahua-muffin",
    "type": "Simulation",
    "label": {
-    "ko": "치와와·머핀 16칸 퀴즈",
+    "ko": "치와와·머핀 16개 자리 퀴즈",
     "en": "Chihuahua or muffin quiz"
    },
    "page": "1-3_deep_learning",

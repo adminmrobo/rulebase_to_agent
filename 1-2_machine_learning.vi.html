@@ -885,7 +885,7 @@ function mountIndex(root){
     '<p class="note gnote">Chọn một mục thì chỉ hiện các mục lân cận nối trực tiếp với nó. Bạn cũng có thể bấm vào điểm trên đồ thị.</p></div></div>'+
     '<h3>Đường bậc thang — điều cần biết trước và chuỗi giới hạn</h3><div class="path ladder"></div>'+
     '<h3>Câu hỏi còn mở · cần kiểm tra</h3><ul class="todo qs"></ul>';
-  // 자리 수 계산 오류 방지: 개념+방법 합
+  // 자리 개수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
   types.forEach(function(t){var b=el('button','tchip',tl(t)+' '+count[t]); b.type='button'; b.setAttribute('aria-pressed',on[t]);
