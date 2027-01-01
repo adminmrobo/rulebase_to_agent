@@ -11,7 +11,12 @@ function R(x,y,w,h,c,r,s){G.beginPath();if(G.roundRect)G.roundRect(x,y,Math.max(
 function O(x,y,r,c,s){G.beginPath();G.arc(x,y,Math.max(0,r),0,7);if(c){G.fillStyle=c;G.fill()}if(s){G.strokeStyle=s;G.lineWidth=2;G.stroke()}}
 function Ln(x,y,X,Y,c,w,d){G.beginPath();G.moveTo(x,y);G.lineTo(X,Y);G.strokeStyle=c;G.lineWidth=w||2;G.setLineDash(d||[]);G.stroke();G.setLineDash([])}
 function Ar(x,y,X,Y,c,w){Ln(x,y,X,Y,c,w);var a=Math.atan2(Y-y,X-x);G.beginPath();G.moveTo(X,Y);G.lineTo(X-9*Math.cos(a-.5),Y-9*Math.sin(a-.5));G.lineTo(X-9*Math.cos(a+.5),Y-9*Math.sin(a+.5));G.fillStyle=c;G.fill()}
-function T(s,x,y,z,c,al,b){G.font=(b?'700 ':'500 ')+z+'px "IBM Plex Sans KR",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';G.fillStyle=c||C.i;G.textAlign=al||'left';G.textBaseline='middle';G.fillText(s,x,y)}
+/* 외국어: scenes.<언어>.js 가 window.LAB_T 를 채운다. 숫자는 {0},{1}…, 만 단위 수는 {X0}(풀어 쓴 수)·{M0}(백만 단위) */
+var TR=window.LAB_T||null,KO=/[가-힣]/;
+function tr(s){if(!TR||!KO.test(s))return s;if(TR[s])return TR[s];var n=[],k=s.replace(/\d[\d,]*(?:\.\d+)?/g,function(m){n.push(m);return'{'+(n.length-1)+'}'}),v=TR[k];if(!v){(window.LAB_MISS=window.LAB_MISS||{})[k]=1;return s}
+ return v.replace(/\{([XM]?)(\d)\}/g,function(_,f,i){var a=n[+i];if(!f)return a;a=+a.replace(/,/g,'');return f==='X'?fmt(a*1e4):String(Math.round(a)/100)})}
+function T(s,x,y,z,c,al,b){var o=String(s);s=tr(o);if(s!==o)z=fit(o,s,x,z,al,b);G.font=(b?'700 ':'500 ')+z+'px "IBM Plex Sans KR",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';G.fillStyle=c||C.i;G.textAlign=al||'left';G.textBaseline='middle';G.fillText(s,x,y)}
+function fit(o,s,x,z,al,b){var f=(b?'700 ':'500 ')+z+'px "IBM Plex Sans KR",Pretendard,sans-serif';G.font=f;var k=G.measureText(o).width*(N()?1.15:1.4)+8,w=G.measureText(s).width,e=al==='center'?2*Math.min(x,W-x)-6:al==='right'?x-4:W-x-4,m=Math.min(k,e);return w<=m?z:Math.max(Math.min(z,N()?9:11),z*m/w)}
 function P(x,y,w,h,c,n,s){R(x,y,w,h,c||C.w,3,s||C.l);for(var i=0;i<(n||0);i++)Ln(x+5,y+8+i*7,x+w-5-(i%2)*6,y+8+i*7,C.l,2)}
 function A(u,f){G.save();G.globalAlpha*=u;f();G.restore()}
 function Im(k,x,y,h,hop){var m=IMG[k];if(!m){m=IMG[k]=new Image();m.onload=function(){LIVE.forEach(function(s){if(!s.on)s.paint()})};m.src=BASE+k+'.webp'}if(m.complete&&m.naturalWidth){var w=m.naturalWidth*h/m.naturalHeight;G.imageSmoothingEnabled=false;G.drawImage(m,x-w/2,y-h-(hop||0),w,h)}}
@@ -132,8 +137,8 @@ SC.split={d:10,c:[[0,'1,000조각을 창 하나에 넣으면 견줄 쌍이 100�
  if(u>.5)T('4만 × 5 = 모두 20만 쌍',W/2,50,N()?17:21,C.g,'center',1)}};
 var LIVE=[];
 function init(c){var sc=SC[c.getAttribute('data-scene')];if(!sc)return;BASE=c.getAttribute('data-cast')||BASE;var box=c.closest('.ls'),btn=box.querySelector('button'),rg=box.querySelector('input'),cap=box.querySelector('.ls-cap'),s={on:false,t:0,last:0,ci:-1,vis:false},red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;s.want=!red;rg.max=sc.d;rg.step=.05;
- s.paint=function(){var cw=c.clientWidth||700;W=cw<560?380:760;H=320;S=cw/W;var d=Math.min(2,window.devicePixelRatio||1);var pw=Math.round(cw*d),ph=Math.round(H*S*d);if(c.width!==pw||c.height!==ph){c.width=pw;c.height=ph;c.style.height=H*S+'px'}G=c.getContext('2d');G.setTransform(S*d,0,0,S*d,0,0);G.clearRect(0,0,W,H);sc.f(s.t);var i=0;sc.c.forEach(function(q,j){if(s.t>=q[0])i=j});if(i!==s.ci){s.ci=i;cap.textContent=sc.c[i][1]}};
- function lab(){btn.textContent=s.want?'멈추기':'움직이기';btn.setAttribute('aria-pressed',s.want?'true':'false')}
+ s.paint=function(){var cw=c.clientWidth||700;W=cw<560?380:760;H=320;S=cw/W;var d=Math.min(2,window.devicePixelRatio||1);var pw=Math.round(cw*d),ph=Math.round(H*S*d);if(c.width!==pw||c.height!==ph){c.width=pw;c.height=ph;c.style.height=H*S+'px'}G=c.getContext('2d');G.setTransform(S*d,0,0,S*d,0,0);G.clearRect(0,0,W,H);sc.f(s.t);var i=0;sc.c.forEach(function(q,j){if(s.t>=q[0])i=j});if(i!==s.ci){s.ci=i;cap.textContent=tr(sc.c[i][1])}};
+ function lab(){btn.textContent=tr(s.want?'멈추기':'움직이기');btn.setAttribute('aria-pressed',s.want?'true':'false')}
  function fr(n){if(!s.on)return;s.t+=Math.min(.1,(n-s.last)/1000);s.last=n;if(s.t>sc.d+1.5)s.t=0;var k=s.t;s.t=Math.min(s.t,sc.d-.01);s.paint();s.t=k;rg.value=Math.min(k,sc.d);requestAnimationFrame(fr)}
  s.sync=function(){var go=s.want&&s.vis&&!document.hidden;if(go&&!s.on){s.on=true;s.last=performance.now();requestAnimationFrame(fr)}else if(!go)s.on=false};
  btn.addEventListener('click',function(){s.want=!s.want;lab();s.sync()});rg.addEventListener('input',function(){s.want=false;lab();s.sync();s.t=Math.min(+rg.value,sc.d-.01);s.paint()});

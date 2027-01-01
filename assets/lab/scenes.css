@@ -16,3 +16,6 @@
 .ls-line.r{grid-template-columns:1fr 72px}.ls-line.r img{order:2}.ls-line.r>div{border-left:1px solid var(--line);border-right:4px solid var(--c,#888);border-radius:14px 4px 14px 14px}
 .ls-sia{--c:#4b5563}.ls-moa{--c:#a3591b}.ls-x1{--c:#b83275}.ls-x2{--c:#0f766e}.ls-x3{--c:#8a6d00}.ls-doc{--c:#0e6b8a}.ls-asst{--c:#9d3c8c}.ls-fly{--c:#b3261e}.ls-robo{--c:#2f6b3a}
 @media (max-width:600px){.ls{padding:14px 12px}.ls-line{grid-template-columns:54px 1fr;gap:8px}.ls-line.r{grid-template-columns:1fr 54px}.ls-line img{width:54px;height:54px}}
+
+/* 정리 절의 복습 그림 */
+.lab-art{margin:16px 0 20px}.lab-art img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #dfe4ea}.lab-art figcaption{margin-top:8px;font-size:15.5px;line-height:1.7}
