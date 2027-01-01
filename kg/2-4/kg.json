@@ -41,7 +41,10 @@
    "domain": [
     "ai"
    ],
-   "family": "systems"
+   "family": "systems",
+   "definition": {
+    "ko": "지휘자가 띄워 일부를 맡기는 에이전트. 자기 맥락을 따로 쥐고 일하며, 끝나면 결과만 지휘자에게 돌려준다."
+   }
   },
   {
    "id": "lab:concept/token-cost",
@@ -415,6 +418,267 @@
    "confidence": "high",
    "coverage": "explained",
    "match": []
+  },
+  {
+   "id": "lab:concept/swarm",
+   "type": "Concept",
+   "label": {
+    "ko": "스웜(에이전트 떼)",
+    "en": "Agent swarm"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "여러 에이전트를 한꺼번에 띄워 하나의 일을 맡기는 구성. 쓸 수 있는 계산과 다룰 수 있는 맥락을 함께 늘리려는 방법."
+   }
+  },
+  {
+   "id": "lab:concept/peer-messaging",
+   "type": "Concept",
+   "label": {
+    "ko": "워커끼리 직접 통신",
+    "en": "Peer-to-peer worker messaging"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "워커가 지휘자를 거치지 않고 서로에게 바로 알린 것을 전하는 길. 한 워커가 알아낸 것이 그 자리에서 다른 워커에게 건너간다."
+   }
+  },
+  {
+   "id": "lab:method/message-board",
+   "type": "Method",
+   "label": {
+    "ko": "공용 게시판",
+    "en": "Message Board"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "워커가 각자 일하면서 공용 게시판에 올리고 서로에게 직접 쪽지도 보내는 구조."
+   }
+  },
+  {
+   "id": "lab:method/metaharness",
+   "type": "Method",
+   "label": {
+    "ko": "떨어진 워커(메타하네스)",
+    "en": "Metaharness"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "워커가 따로 떨어져 일하고 지휘자가 조율하는 구조. 제품에 따라 워커끼리 말할 수 있는 것도 있다."
+   }
+  },
+  {
+   "id": "lab:method/dynamic-workflows",
+   "type": "Method",
+   "label": {
+    "ko": "동적 작업흐름",
+    "en": "Dynamic Workflows"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "지휘자가 짧은 프로그램을 짜서 워커를 띄우고 거두는 구조. 비용을 통제하기 쉽다."
+   }
+  },
+  {
+   "id": "lab:claim/letta-swarm",
+   "type": "Claim",
+   "label": {
+    "ko": "두 과제 세 모델의 여섯 번의 비교 중 다섯 번은 공용 게시판이 앞섰다.",
+    "en": "Message Board led 5 of 6 cells."
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "source": [
+    {
+     "ref": "letta2026swarm",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/letta-gemini-flip",
+   "type": "Claim",
+   "label": {
+    "ko": "Gemini 4 Neon의 기억 파일 과제에서는 동적 작업흐름 66.7%가 공용 게시판 57.8%보다 높았다.",
+    "en": "Dynamic Workflows beat Message Board on Gemini FrontierMemory."
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "source": [
+    {
+     "ref": "letta2026swarm",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:limitation/letta-confound",
+   "type": "Limitation",
+   "label": {
+    "ko": "구조와 구현이 갈라지지 않음",
+    "en": "Architecture and implementation confounded"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "구조마다 공개된 도구를 하나씩만 써서, 구조가 좋아 난 차이인지 그 도구가 잘 만들어져 난 차이인지 가리기 어렵다. 원문이 아니라 이 글의 판단."
+   }
+  },
+  {
+   "id": "lab:limitation/mid-run-reading",
+   "type": "Limitation",
+   "label": {
+    "ko": "중간값을 최종값으로 읽기",
+    "en": "Reading a mid-run value as final"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems",
+   "definition": {
+    "ko": "시간에 따라 올라가는 그림을 중간에 멈춰 읽으면 순위와 차이가 끝값과 달라진다. 숫자를 옮기기 전에 언제 찍힌 값인지 본다."
+   }
+  },
+  {
+   "id": "lab:openquestion/opus-memory-label",
+   "type": "OpenQuestion",
+   "label": {
+    "ko": "Claude Opus 5.5의 기억 파일 통과율은 원문에 이름표가 없어 배치로 읽은 값이다. 확인이 필요하다.",
+    "en": "Opus FrontierMemory block label unconfirmed."
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#s9",
+   "level": 1,
+   "status": "open",
+   "confidence": "low",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems"
+  },
+  {
+   "id": "lab:work/letta2026swarm",
+   "type": "Work",
+   "label": {
+    "ko": "Studying Swarm Architectures",
+    "en": "Studying Swarm Architectures"
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems"
+  },
+  {
+   "id": "lab:quiz/p2-4-check-4",
+   "type": "QuizItem",
+   "label": {
+    "ko": "Letta가 비교한 세 구조 가운데, 워커끼리 지휘자를 거치지 않고 바로 주고받을 수 있었던 것은?",
+    "en": ""
+   },
+   "page": "2-4_orchestration",
+   "anchor": "#check",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": [],
+   "domain": [
+    "ai"
+   ],
+   "family": "systems"
   }
  ],
  "edges": [
@@ -618,6 +882,104 @@
    "s": "lab:quiz/p2-4-check-3",
    "p": "lab:assesses",
    "o": "lab:concept/coupling",
+   "anchor": "#check",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/swarm",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/message-board",
+   "p": "lab:partOf",
+   "o": "lab:concept/swarm",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/metaharness",
+   "p": "lab:partOf",
+   "o": "lab:concept/swarm",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/dynamic-workflows",
+   "p": "lab:partOf",
+   "o": "lab:concept/swarm",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/peer-messaging",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/message-board",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/message-board",
+   "p": "lab:broader",
+   "o": "lab:method/orchestration",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-swarm",
+   "p": "lab:supports",
+   "o": "lab:concept/peer-messaging",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-swarm",
+   "p": "lab:assertedIn",
+   "o": "lab:work/letta2026swarm",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-gemini-flip",
+   "p": "lab:assertedIn",
+   "o": "lab:work/letta2026swarm",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-swarm",
+   "p": "lab:hasLimitation",
+   "o": "lab:claim/letta-gemini-flip",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-swarm",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/letta-confound",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/letta-swarm",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/mid-run-reading",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/peer-messaging",
+   "p": "lab:hasLimitation",
+   "o": "lab:concept/token-cost",
+   "anchor": "#s9",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/p2-4-check-4",
+   "p": "lab:assesses",
+   "o": "lab:method/message-board",
    "anchor": "#check",
    "confidence": "high"
   }

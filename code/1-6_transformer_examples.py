@@ -11,7 +11,7 @@ def self_attention(X, Wq, Wk, Wv, mask=None):
     Q, K, V = X @ Wq, X @ Wk, X @ Wv          # 질문 · 꼬리표 · 내용
     S = Q @ K.T / np.sqrt(K.shape[1])          # 모든 단어 쌍의 관련도
     if mask is not None:
-        S = np.where(mask, S, -1e9)             # 보면 안 되는 칸은 지움
+        S = np.where(mask, S, -1e9)             # 보면 안 되는 자리는 지움
     A = softmax(S)                              # 줄마다 합이 1인 가중치
     return A @ V, A
 
@@ -19,7 +19,7 @@ rng = np.random.default_rng(0)
 X = rng.normal(size=(4, 8))                     # 단어 4개, 각 8차원
 Wq, Wk, Wv = (rng.normal(size=(8, 8)) for _ in range(3))
 out, A = self_attention(X, Wq, Wk, Wv)
-print("[예제 1] 어텐션 가중치 (줄 = 보는 단어, 칸 = 보이는 단어)")
+print("[예제 1] 어텐션 가중치 (줄 = 보는 단어, 자리 = 보이는 단어)")
 print(A)
 print("  줄마다 합:", A.sum(1))
 

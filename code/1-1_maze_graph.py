@@ -57,4 +57,4 @@ if __name__ == "__main__":
         mz = make_maze(seed); nodes, edges = to_graph(mz)
         b = search(nodes, edges, "BFS"); d = search(nodes, edges, "DFS")
         if d[2] > b[2] and len(nodes) <= 26:
-            print(f"seed {seed}: 상태 {len(nodes)}개, 연결선 {len(edges)}개 | BFS 방문 {len(b[0])}, 경로 {b[2]}칸({len(b[1])-1}구간) | DFS 방문 {len(d[0])}, 경로 {d[2]}칸")
+            print(f"seed {seed}: 상태 {len(nodes)}개, 연결선 {len(edges)}개 | BFS 방문 {len(b[0])}, 경로 {b[2]}자리({len(b[1])-1}구간) | DFS 방문 {len(d[0])}, 경로 {d[2]}자리")

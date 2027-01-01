@@ -243,7 +243,7 @@
    "id": "lab:claim/lstm-1997",
    "type": "Claim",
    "label": {
-    "ko": "LSTM은 기억 칸으로 긴 의존을 다뤘다.",
+    "ko": "LSTM은 기억 자리로 긴 의존을 다뤘다.",
     "en": "LSTM handled long dependencies."
    },
    "page": "1-6_transformer",

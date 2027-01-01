@@ -826,7 +826,7 @@ function mountIndex(root){
     '<p class="note gnote">Elementni tanlasangiz, faqat u bilan bevosita bogʻlangan qoʻshnilar koʻrsatiladi. Grafdagi nuqtani bossangiz ham boʻladi.</p></div></div>'+
     '<h3>Narvon yoʻli — avval bilish kerak boʻlgan narsalar va cheklovlar zanjiri</h3><div class="path ladder"></div>'+
     '<h3>Ochiq savollar · tekshirish kerak</h3><ul class="todo qs"></ul>';
-  // 자리 수 계산 오류 방지: 개념+방법 합
+  // 자리 개수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
   types.forEach(function(t){var b=el('button','tchip',tl(t)+' '+count[t]); b.type='button'; b.setAttribute('aria-pressed',on[t]);

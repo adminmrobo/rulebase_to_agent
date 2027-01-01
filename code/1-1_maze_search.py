@@ -47,7 +47,7 @@ mz = make_maze(seed); nodes, edges = to_graph(mz); adj = adjacency(nodes, edges)
 res = {}
 for name, f in [("BFS", bfs), ("DFS", dfs), ("다익스트라", dijkstra)]:
     o, par = f(adj); p = path_of(par); res[name] = (o, p)
-    print(f"{name:6s} 방문 {len(o):2d}/{len(nodes)}개 상태, 경로 {len(p)-1}구간 {cells(edges, p)}칸")
+    print(f"{name:6s} 방문 {len(o):2d}/{len(nodes)}개 상태, 경로 {len(p)-1}구간 {cells(edges, p)}자리")
 if len(sys.argv) > 2:
     idx = {n: i for i, n in enumerate(sorted(nodes, key=lambda c: (c[1], c[0])))}
     D = {"W": W, "H": H, "open": [[x, y, [[a, b] for a, b in sorted(mz[(x, y)])]] for (x, y) in sorted(mz)],

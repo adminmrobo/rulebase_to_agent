@@ -816,7 +816,7 @@ function mountIndex(root){
     '<p class="note gnote">項目を選ぶと、その項目と直接つながった隣接項目だけを表示します。グラフの点を押しても構いません。</p></div></div>'+
     '<h3>はしご経路 — まず知るべきことと限界の連鎖</h3><div class="path ladder"></div>'+
     '<h3>未解決の問い · 要確認</h3><ul class="todo qs"></ul>';
-  // 자리 수 계산 오류 방지: 개념+방법 합
+  // 자리 개수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
   types.forEach(function(t){var b=el('button','tchip',tl(t)+' '+count[t]); b.type='button'; b.setAttribute('aria-pressed',on[t]);

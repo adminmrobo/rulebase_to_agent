@@ -50,7 +50,7 @@ for ep in [1, 5, 20, 50, 200]:
     n, total = log[ep - 1]
     print(f"  {ep:3d}번째 시도: {n:3d}걸음, 총보상 {total:6.1f}")
 
-print("\n  학습된 행동 지도 (각 칸에서 고르는 방향)")
+print("\n  학습된 행동 지도 (각 자리에서 고르는 방향)")
 for r in range(H):
     row = ""
     for c in range(W):
